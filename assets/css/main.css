@@ -47,12 +47,7 @@ a:focus-visible { outline: 3px solid #ca7620; outline-offset: 5px; border-radius
 .night, footer { background-color: var(--night); color: #fff; }
 .night a, footer a { color: inherit; }
 .night a:focus-visible, footer a:focus-visible { outline-color: var(--mint); }
-#sovndagbok {
-  background-image: linear-gradient(90deg, rgba(4,24,41,.76), rgba(4,24,41,.4) 42%, rgba(4,24,41,.04) 80%),
-                    linear-gradient(180deg, rgba(2,16,30,.4), transparent 38%), url('../../images/kveld.webp');
-  background-size: cover;
-  background-position: 66% center;
-}
+#sovndagbok { background-image: radial-gradient(ellipse 42rem 35rem at 74% 63%, #18515d, transparent 83%); }
 .mast, .mast nav, .foot { display: flex; align-items: center; }
 .mast {
   min-height: 96px;
@@ -168,7 +163,7 @@ a:focus-visible { outline: 3px solid #ca7620; outline-offset: 5px; border-radius
   .brand { width: 128px; margin-left: -4px; }
   .clinic { font-size: .82rem; gap: 7px; padding: 9px 13px; }
   .mast nav { font-size: clamp(.78rem, 3.4vw, .93rem); gap: 5px; }
-  #sovndagbok { background-position: 72% center; background-image: linear-gradient(180deg, #061d34ee, #061d3499 52%, #02142733), url('../../images/kveld.webp'); }
+  #sovndagbok { background-image: radial-gradient(ellipse 26rem 25rem at 50% 95%, #18515d, transparent 95%); }
   .hero { display: flex; flex-direction: column; text-align: center; min-height: 0; gap: 32px; padding-block: 52px 0; overflow: hidden; }
   .kicker { font-size: .7rem; gap: 10px; }
   .intro .kicker { justify-content: center; margin-bottom: 15px; }
